@@ -1,24 +1,40 @@
 # Double Dragon II: The Revenge – Unified Edition
 
-**Japanese Famicom version in English, with US art, fixed ending audio, and a new final-boss animation.**
+**Version 1.0 · by Neon Parallax**
 
-An English translation of the Famicom version of Double Dragon II: The Revenge.
+The best of both versions of Double Dragon II, in one game. Unified Edition pairs the Famicom original's gameplay with the US release's cutscene art, then goes further with a faithful new translation, fixed ending audio and a new final-boss defeat animation.
+
+The base is the Japanese Famicom *Double Dragon II*, and its gameplay is untouched.
 
 ![screenshot 0](screenshots/shot_00_menu.png) ![screenshot 3](screenshots/shot_03.png) ![screenshot 11](screenshots/shot_11.png) ![final boss defeat](screenshots/boss_light.gif)
 
-## Features
+## What's changed
 
 - **US cutscene art.** All 35 cutscene screens use the more detailed artwork of the US release.
-- **Revised story.** A new English script, restored from the Japanese with care. Where the US version took liberties, the story beats are back: the feud between the two fighting schools, who killed Marian, the final boss's reason for the fight and his farewell, and an ending that leaves the angel to the imagination. Mixed-case lettering.
+- **A faithful new translation.** The English script was written fresh from the Japanese, in mixed-case lettering. Where the US version took liberties, the story beats are back:
+  - the feud between the two fighting schools
+  - who killed Marian
+  - the final boss's reason for the fight, and his farewell
+  - an ending that leaves the angel to the imagination
 - **Fixed ending audio.** The music no longer stalls while cutscene pages load.
-- **New final-boss defeat.** The column of light around the fallen boss flares and flickers with the sound, then fades.
+- **A new final-boss defeat animation.** The column of light around the fallen boss flares and flickers with the sound, then fades.
 
-The game itself is the Japanese one: its difficulty, enemy balance and title screen are unchanged. Easy, Normal and Difficult each let you play all nine missions to the full ending, unlike the US version's skill levels, which can end the game early.
+## What's unchanged
+
+Difficulty, enemy balance and the title screen are the Japanese ones.
+
+## Why start from the Japanese game
+
+For players who know only the US release, the Famicom version plays differently in a few ways that matter. Its skill levels each cover the whole game: "Easy", "Normal" and "Difficult" all play all nine missions through to the full ending. In the US version, the lower skill levels end early, at Mission 3 and Mission 8, and only the top setting reaches Mission 9.
+
+The settings also change the game itself. In Mission 6, for example, the disappearing platforms vary with the skill level, where the US version always shows one platform at a time. Nothing is sacrificed in challenge: "Difficult" has more aggressive enemies with more health than the US top setting. Continues are on by default, where the US version asks for a cheat code at the Game Over screen.
+
+Unified Edition keeps that game and brings the US cutscene art and a faithful English story to it.
 
 ## Liberties taken
 
-- **"MISSION 9: FATED SHOWDOWN".** The Japanese title says only "Showdown". "Fated" is added emphasis.
-- **"You'll be killed by your own selves."** A literal rendering, kept because it foreshadows the Mission 8 Illusion stage.
+- **"MISSION 9: FATED SHOWDOWN"**: the Japanese title says only "Showdown". "Fated" is added emphasis.
+- **"You'll be killed by your own selves"** (before Mission 8): a literal rendering, kept because it foreshadows the Mission 8 Illusion stage.
 
 ## Download
 

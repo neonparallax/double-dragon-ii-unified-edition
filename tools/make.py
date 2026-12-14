@@ -1,4 +1,4 @@
-"""Build Double Dragon II Famicom Translation from the Japanese ROM.
+"""Build Double Dragon II: The Revenge – Unified Edition from the Japanese ROM.
 
     python3 make.py              # rebuild Release 1.0 and check its CRC (67F55B76)
     python3 make.py "Test 0.1"   # build the current version as a test build
