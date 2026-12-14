@@ -1,0 +1,7 @@
+*.nes
+*.fds
+*.bin
+*.sav
+*.tsv
+__pycache__/
+.DS_Store
