@@ -20,13 +20,13 @@ Main patch (MMC3, same cartridge hardware as 1.0):
 **Menus**
 - The mode menu has the US heading "DOUBLE DRAGON II: THE REVENGE" and is centered on the screen.
 - The two-player options now carry a description: Play A "CAN'T HIT EACH OTHER", Play B "CAN HIT EACH OTHER".
-- Continue screen (after a Game Over): the cursor is a heart again (1.0 showed a "?" there), and "START" now reads "NEW GAME". "START" next to "CONTINUE" did not say what it would start; "NEW GAME" says it starts the game over.
+- Continue screen (after a Game Over): the cursor is a heart again (1.0 showed a "?" there), and "START" now reads "NEW GAME". Next to "CONTINUE", "START" could be taken for "carry on" and lose a player's progress by accident; "NEW GAME" says it starts the game over.
 
 **Unchanged:** gameplay, difficulty, the script apart from the two changes above, and the title screen.
 
 New optional add-on patch, **Expanded Audio (MMC5)**:
 - Sound effects that took over the music's two pulse channels now play on the MMC5's own channels, so the music keeps playing under them. Effects on the noise channel still drop the drums briefly, as in the original, and the short jingles still take over the music on purpose.
-- Bass lines: the game's own bass is doubled on an extra channel, mostly an octave lower. The tunes are not changed.
+- Bass lines on an extra channel, arranged song by song: some double the game's own bass an octave lower, many are written to complement the music. The aim was for the bass to feel as if it had always been there, not a remix. The melodies are unchanged.
 - Needs MMC5 expansion audio. Where that audio isn't heard (an unmodified NES, or a cart that runs MMC5 without its sound, such as the PowerPak), the moved effects and the bass go silent and it sounds worse than the main patch.
 
 ## 1.0 (2026-12-14)

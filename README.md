@@ -2,7 +2,7 @@
 
 **Version 1.1 · by Neon Parallax**
 
-Both versions of Double Dragon II, in one game. Unified Edition pairs the Famicom original's gameplay with the US release's cutscene art, then goes further with a faithful new translation, cutscenes that unfold line by line, menu fixes, fixed ending audio and a new final-boss defeat animation. An optional Expanded Audio patch adds bass lines and keeps sound effects from cutting the music, for systems that play MMC5 audio.
+Both versions of Double Dragon II, in one game. The Famicom original and the US release each have something the other lacks. The Famicom game is the more complete game to play, and its story is told in full. The US release redrew most of the cutscene art in more detail, but its script rewrote much of the story. **Unified Edition** takes the Famicom game, gives it the US cutscene art and a faithful new English translation, and then refines how the cutscenes play, fixes the menus and the ending audio, and adds a new final-boss defeat animation. An optional Expanded Audio patch adds bass lines and keeps sound effects from cutting the music, for systems that play MMC5 audio.
 
 The base is the Japanese Famicom *Double Dragon II*, and its gameplay is untouched.
 
@@ -12,17 +12,38 @@ The base is the Japanese Famicom *Double Dragon II*, and its gameplay is untouch
 
 ## What's changed
 
-- **Cutscene art from both versions.** Most screens use the more detailed artwork of the US release. Two use the Famicom art: the Mission 1 card's eye banner, whose orange sides fade away to leave the face, and the Mission 3 skyline, which gains the spire from the US picture and a few twinkling windows.
-- **A faithful new translation.** The English script was written fresh from the Japanese, in mixed-case lettering. Where the US version took liberties, the story beats are back:
+### Cutscene art from both versions
+
+The US release redrew the cutscenes with more detailed artwork. Unified uses the US art on most screens and keeps the two Famicom drawings that work better:
+
+- **Mission 1 card.** The Famicom game opens Mission 1 with a pair of eyes on a wide orange banner. The US version cropped it down to the eyes and added a new page with a fighter. Unified shows the Famicom banner, fades its orange sides away to leave the face, then moves on to the US fighter page.
+- **Mission 3 skyline.** Unified uses the Famicom city, with its colored lights, and adds the spire from the US picture. A few of its windows twinkle.
+
+### Story and text
+
+- **A faithful new translation.** The English script was written fresh from the Japanese, in mixed-case lettering, where the US version used capitals only. Where the US version took liberties, the story beats are back:
   - the feud between the two fighting schools
   - who killed Marian
   - the final boss's reason for the fight, and his farewell
   - an ending that leaves the angel to the imagination
-- **Cutscenes that unfold.** Lines appear one after another as each scene plays out, and the mission title comes last. Each page lasts about as long as its text takes to read, and pages that end on a mission title wait for a button press. A or B moves on one step; Start skips the rest of a mission's cutscene. The ending plays at its original pace, timed to its music.
-- **"CLUNK!"** Mission 3's sound word, as Billy and Jimmy grab the escaping helicopter. The Japanese game has a hard-grab sound there, the US version spelled out "G·R·A·S·P", and 1.0 used "CLANK!". "CLANK!" suggests metal on metal, which is not what a grab is, so 1.1 uses "CLUNK!": a lower, duller word, redrawn in new lettering and paired with one of the game's own low impact sounds.
-- **Menus.** The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centered, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen after a Game Over offers "CONTINUE" and "NEW GAME", with a heart cursor. 1.0 showed "START" there, with a "?" where the heart belongs; "START" next to "CONTINUE" did not say what it would start, and "NEW GAME" says it starts the game over.
-- **Fixed ending audio.** The music no longer stalls while cutscene pages load.
-- **A new final-boss defeat animation.** The column of light around the fallen boss flares and flickers with the sound, then fades.
+- **"CLUNK!"** When Billy and Jimmy grab the escaping helicopter in Mission 3, the Japanese game shows a hard-grab sound word. The US version spelled out "G·R·A·S·P", and Unified 1.0 used "CLANK!", which suggests metal on metal. 1.1 uses "CLUNK!", a lower, duller word, in new lettering, and pairs it with one of the game's own low impact sounds.
+- **Ending speech rebalanced.** In 1.0, the first page of the final boss's speech held 47 words for its ten seconds, more than most players can read. 1.1 moves its second half to the next page, which had room. The words are the same.
+
+### Cutscene pacing and controls
+
+- **Pages that unfold.** In the original game, each cutscene page appears all at once, and every mission page stays up for the same ten seconds, however much or little it says. Unified builds each page in beats: lines appear one after another as the scene plays out, and the mission title comes last. A page lasts about as long as its text takes to read. Pages that end on a mission title wait for a button press, so the mission starts when the player is ready.
+- **Buttons.** Originally, A or Start only turned the page, and a mission's cutscene couldn't be skipped as a whole. Now A or B moves on one step, and Start skips the rest of a mission's cutscene, as it already did for the opening.
+- **The ending keeps its timing.** Its pages are timed to the music, so it plays at its original pace and still can't be skipped.
+
+### Menus
+
+- **Mode menu.** Unified keeps the Famicom mode menu and gives it the heading from the US release, "DOUBLE DRAGON II: THE REVENGE". The menu is now centered on the screen; in the original it sits slightly off to one side. The menu never said how the two two-player modes differ, so a line under the options now does: Play A "CAN'T HIT EACH OTHER", Play B "CAN HIT EACH OTHER".
+- **Continue screen.** The Famicom game offers a continue screen after a Game Over, with "CONTINUE" and "START". In 1.0 its heart cursor showed up as a "?". That is fixed, and "START" now reads "NEW GAME". Next to "CONTINUE", "START" can be taken for "carry on", but it starts the game over from Mission 1, so a player could lose their progress by accident.
+
+### Sound and the final boss
+
+- **Fixed ending audio.** In the original, the ending music stalls each time a cutscene page loads. In Unified it plays through.
+- **A new final-boss defeat animation.** The original shows the fallen boss in a column of light as a still picture. Unified animates the light with the sound: it flares and flickers, then fades.
 
 ## What's unchanged
 
@@ -38,10 +59,12 @@ Unified Edition keeps that game and brings the US cutscene art and a faithful En
 
 ## Expanded Audio (optional, MMC5)
 
-A second, optional patch is a complete version of Unified 1.1, used instead of the main patch on the same ROM. It moves the game to the MMC5 mapper and uses its two extra sound channels:
+The NES has four main sound channels: two pulse channels, a triangle and a noise channel. In the original game, sound effects borrow one of these channels while they play, so part of the music drops out each time. The MMC5 chip, found in a few NES cartridges, adds two more pulse channels.
 
-- **Sound effects no longer cut the music.** Sound effects that took over the music's pulse channels now play on the MMC5 channels, so the music keeps playing under them. Effects on the noise channel still drop the drums briefly, as in the original, and the short jingles still take over the music on purpose.
-- **Bass lines.** The game's own bass is doubled on an extra channel, mostly an octave lower, for more weight. The tunes are not changed.
+Expanded Audio is a second, complete version of Unified 1.1 that moves the game to the MMC5 and puts those channels to use. Use it instead of the main patch, on the same ROM.
+
+- **Sound effects no longer cut the music.** Effects that took over the music's pulse channels now play on the MMC5 channels, so the melody and harmony carry on under them. Effects on the noise channel still drop the drums briefly, as in the original, and the short jingles still take over the music on purpose.
+- **Bass lines.** In the original, the bass is carried by the triangle channel alone. Expanded Audio adds a bass part on an MMC5 channel, arranged song by song: some songs double the game's own bass an octave lower, and many have a part written to complement the music. The guiding principle was that the bass should feel as if it had always been there, not to remix the music. The melodies are unchanged.
 
 Expanded Audio needs a system or emulator that plays MMC5 expansion audio. Where that audio isn't heard (an unmodified NES, or a cart that runs MMC5 without its sound, such as the PowerPak), the moved effects and the bass go silent, and the game sounds worse than with the main patch. **If in doubt, use the main patch.**
 
