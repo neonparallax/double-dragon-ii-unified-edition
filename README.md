@@ -19,8 +19,8 @@ The base is the Japanese Famicom *Double Dragon II*, and its gameplay is untouch
   - the final boss's reason for the fight, and his farewell
   - an ending that leaves the angel to the imagination
 - **Cutscenes that unfold.** Lines appear one after another as each scene plays out, and the mission title comes last. Each page lasts about as long as its text takes to read, and pages that end on a mission title wait for a button press. A or B moves on one step; Start skips the rest of a mission's cutscene. The ending plays at its original pace, timed to its music.
-- **"CLUNK!"** Mission 3's sound word is redrawn and paired with one of the game's own impact sounds.
-- **Menus.** The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centered, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen offers "CONTINUE" and "NEW GAME", with a heart cursor.
+- **"CLUNK!"** Mission 3's sound word, as Billy and Jimmy grab the escaping helicopter. The Japanese game has a hard-grab sound there, the US version spelled out "G·R·A·S·P", and 1.0 used "CLANK!". "CLANK!" suggests metal on metal, which is not what a grab is, so 1.1 uses "CLUNK!": a lower, duller word, redrawn in new lettering and paired with one of the game's own low impact sounds.
+- **Menus.** The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centered, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen after a Game Over offers "CONTINUE" and "NEW GAME", with a heart cursor. 1.0 showed "START" there, with a "?" where the heart belongs; "START" next to "CONTINUE" did not say what it would start, and "NEW GAME" says it starts the game over.
 - **Fixed ending audio.** The music no longer stalls while cutscene pages load.
 - **A new final-boss defeat animation.** The column of light around the fallen boss flares and flickers with the sound, then fades.
 

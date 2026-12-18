@@ -7,7 +7,7 @@ Main patch (MMC3, same cartridge hardware as 1.0):
 **Art**
 - Mission 1 intro card: the Famicom eye banner replaces the US card. Its orange sides fade away to leave the face, then the Mission 1 page follows.
 - Mission 3 skyline: the Famicom artwork, with the spire from the US picture added. Some of its windows twinkle.
-- Mission 3: "CLANK!" is now "CLUNK!", with new lettering and one of the game's own impact sounds. The page stays up a second longer.
+- Mission 3: "CLANK!" is now "CLUNK!", with new lettering and one of the game's own low impact sounds. The page stays up a second longer. Background: where Billy and Jimmy grab the escaping helicopter, the Japanese game shows a hard-grab sound, the US version spelled out "G·R·A·S·P", and 1.0 used "CLANK!". "CLANK!" suggests metal on metal, which is not what a grab is, so a lower, duller word and sound replace it.
 
 **Cutscenes**
 - Text appears line by line as each scene unfolds, and the mission title follows after the last line.
@@ -20,7 +20,7 @@ Main patch (MMC3, same cartridge hardware as 1.0):
 **Menus**
 - The mode menu has the US heading "DOUBLE DRAGON II: THE REVENGE" and is centered on the screen.
 - The two-player options now carry a description: Play A "CAN'T HIT EACH OTHER", Play B "CAN HIT EACH OTHER".
-- Continue screen: the cursor is a heart again (1.0 showed a "?"), and "START" now reads "NEW GAME".
+- Continue screen (after a Game Over): the cursor is a heart again (1.0 showed a "?" there), and "START" now reads "NEW GAME". "START" next to "CONTINUE" did not say what it would start; "NEW GAME" says it starts the game over.
 
 **Unchanged:** gameplay, difficulty, the script apart from the two changes above, and the title screen.
 
