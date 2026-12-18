@@ -15,7 +15,7 @@ WHAT CHANGES
 
 - "CLUNK!" Mission 3's sound word is redrawn and paired with one of the game's own impact sounds.
 
-- Menus. The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centred, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen offers "CONTINUE" and "NEW GAME", with a heart cursor.
+- Menus. The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centerd, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen offers "CONTINUE" and "NEW GAME", with a heart cursor.
 
 - Fixed ending audio. The music no longer stalls while cutscene pages load.
 
@@ -67,7 +67,7 @@ Both patches were tested on an Analogue Nt Mini.
 VERSION HISTORY
 1.1  Famicom art for the Mission 1 card and Mission 3 skyline; "CLUNK!"; cutscenes unfold line by line with
      reading-based page lengths and new button controls; ending speech spread across its two screens;
-     mode menu heading, centring and two-player descriptions; continue screen fixes; optional Expanded
+     mode menu heading, centering and two-player descriptions; continue screen fixes; optional Expanded
      Audio patch. Full list: CHANGELOG.md.
 1.0  First release (2026-12-14).
 

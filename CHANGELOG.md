@@ -13,12 +13,12 @@ Main patch (MMC3, same cartridge hardware as 1.0):
 - Text appears line by line as each scene unfolds, and the mission title follows after the last line.
 - Each page lasts about as long as its text takes to read. Pages that end on a mission title wait for a button press (up to about 13 seconds). The opening pages are shorter.
 - A or B moves on one step (the next line, or the next page). Start skips the rest of a mission's cutscene, as it already did for the opening.
-- Mission 4: text and title share one centre line with the picture.
+- Mission 4: text and title share one center line with the picture.
 - Mission 6: the manor comes in with the game's own fade, then Billy's face and lines, then the title.
 - Ending: the final boss's speech is spread more evenly across its two screens (one line split in two; the words are the same). The ending's timing and music are unchanged, and it still can't be skipped.
 
 **Menus**
-- The mode menu has the US heading "DOUBLE DRAGON II: THE REVENGE" and is centred on the screen.
+- The mode menu has the US heading "DOUBLE DRAGON II: THE REVENGE" and is centerd on the screen.
 - The two-player options now carry a description: Play A "CAN'T HIT EACH OTHER", Play B "CAN HIT EACH OTHER".
 - Continue screen: the cursor is a heart again (1.0 showed a "?"), and "START" now reads "NEW GAME".
 
