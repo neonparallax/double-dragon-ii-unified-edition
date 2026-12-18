@@ -18,7 +18,7 @@ Main patch (MMC3, same cartridge hardware as 1.0):
 - Ending: the final boss's speech is spread more evenly across its two screens (one line split in two; the words are the same). The ending's timing and music are unchanged, and it still can't be skipped.
 
 **Menus**
-- The mode menu has the US heading "DOUBLE DRAGON II: THE REVENGE" and is centerd on the screen.
+- The mode menu has the US heading "DOUBLE DRAGON II: THE REVENGE" and is centered on the screen.
 - The two-player options now carry a description: Play A "CAN'T HIT EACH OTHER", Play B "CAN HIT EACH OTHER".
 - Continue screen: the cursor is a heart again (1.0 showed a "?"), and "START" now reads "NEW GAME".
 

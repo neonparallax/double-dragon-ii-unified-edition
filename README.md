@@ -20,7 +20,7 @@ The base is the Japanese Famicom *Double Dragon II*, and its gameplay is untouch
   - an ending that leaves the angel to the imagination
 - **Cutscenes that unfold.** Lines appear one after another as each scene plays out, and the mission title comes last. Each page lasts about as long as its text takes to read, and pages that end on a mission title wait for a button press. A or B moves on one step; Start skips the rest of a mission's cutscene. The ending plays at its original pace, timed to its music.
 - **"CLUNK!"** Mission 3's sound word is redrawn and paired with one of the game's own impact sounds.
-- **Menus.** The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centerd, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen offers "CONTINUE" and "NEW GAME", with a heart cursor.
+- **Menus.** The mode menu carries the US heading "DOUBLE DRAGON II: THE REVENGE", sits centered, and describes the two-player modes: in Play A the players can't hit each other, in Play B they can. The continue screen offers "CONTINUE" and "NEW GAME", with a heart cursor.
 - **Fixed ending audio.** The music no longer stalls while cutscene pages load.
 - **A new final-boss defeat animation.** The column of light around the fallen boss flares and flickers with the sound, then fades.
 
